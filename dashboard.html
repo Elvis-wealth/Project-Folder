@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Management Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <section class="dashboard">
+      <!-- Sidebar -->
+      <div class="sidebar">
+        <div class="logo">
+          <h1>logo</h1>
+        </div>
+
+        <div class="menu-links">
+          <a href="#">
+            <div class="menus">
+              <i class="fa-solid fa-house"></i>
+              <p>Dashboard</p>
+            </div>
+          </a>
+
+          <a href="#">
+            <div class="menus">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <p>Order</p>
+            </div>
+          </a>
+
+          <a href="#">
+            <div class="menus">
+              <i class="fa-solid fa-bars"></i>
+              <p>Menus</p>
+            </div>
+          </a>
+
+          <a href="#">
+            <div class="menus">
+              <i class="fa-solid fa-chart-simple"></i>
+              <p>Analytics</p>
+            </div>
+          </a>
+
+          <a href="#">
+            <div class="menus">
+              <i class="fa-solid fa-tag"></i>
+              <p>Inventory</p>
+            </div>
+          </a>
+
+          <a href="#">
+            <div class="menus">
+              <i class="fa-solid fa-users"></i>
+              <p>Staff</p>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Main Content -->
+
+      <div class="main">
+        <!-- Header -->
+        <div class="header">
+          <!-- search -->
+          <div class="search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Search..." />
+          </div>
+
+          <!-- user profile and Notifications -->
+          <div class="user">
+            <div class="notification">
+              <i class="fa-solid fa-bell"></i>
+            </div>
+            <!-- User Image -->
+            <div class="user-image">
+              <img src="./images/Profile 1.avif" alt="user-image" />
+            </div>
+            <div class="user-name">
+              <p>Oluwatosin Adewale</p>
+              <p class="admin">Admin</p>
+            </div>
+          </div>
+        </div>
+        <!-- Content Area -->
+        <div class="content">
+          <!-- top section -->
+          <div class="top-section">
+            <div class="text">
+              <h2>Orders</h2>
+            </div>
+
+            <!-- Export and Add Product -->
+            <div class="buttons">
+              <button class="export">Export</button>
+              <button class="add">+ Add Product</button>
+            </div>
+          </div>
+          <!-- Orders Table -->
+          <div class="table">
+            <table class="orders-table" role="table" aria-label="Orders table">
+              <!-- Table Header -->
+              <thead>
+                <tr>
+                  <th class="col-check">
+                    <input type="checkbox" aria-label="Select all" />
+                  </th>
+                  <th scope="col">Order ID</th>
+                  <th scope="col">Order Type</th>
+                  <th scope="col">Customer Name</th>
+                  <th scope="col">Date & Time</th>
+                  <th scope="col">Total Amount</th>
+                  <th scope="col">Status</th>
+                  <th scope="col">Actions</th>
+                </tr>
+              </thead>
+              <!-- Table Body -->
+              <tbody>
+                <tr>
+                  <td class="col-check"><input type="checkbox" /></td>
+                  <td>1</td>
+                  <td>Delivery</td>
+                  <td>Jane Doe</td>
+                  <td>13th Sept 2025, 11:00 AM</td>
+                  <td>$50.00</td>
+                  <td>
+                    <span class="pill-completed"
+                      ><span class="dot"></span>Delivered</span
+                    >
+                  </td>
+                  <td class="col-action">⋮</td>
+                </tr>
+
+                <tr>
+                  <td class="col-check"><input type="checkbox" /></td>
+                  <td>2</td>
+                  <td>Processing</td>
+                  <td>John Smith</td>
+                  <td>14th Sept 2025, 12:00 PM</td>
+                  <td>$75.00</td>
+                  <td>
+                    <span class="pill-processing"
+                      ><span class="yellow-dot"></span>Pending</span
+                    >
+                  </td>
+                  <td class="col-action">⋮</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
